@@ -108,9 +108,10 @@ NSString *HotKeyAppToFrontName = @"bring Notational Velocity to the foreground";
 @implementation GlobalPrefs
 
 static void sendCallbacksForGlobalPrefs(GlobalPrefs* self, SEL selector, id originalSender) {
-    // FIXME
+	// FIXME
 	if (originalSender != self) {
-		self->runCallbacksIMP(self, @selector(notifyCallbacksForSelector:excludingSender:), 
+		((void (*)(id, SEL, SEL, id))self->runCallbacksIMP)(self,
+							 @selector(notifyCallbacksForSelector:excludingSender:),
 							 selector, originalSender);
 	}
 }
