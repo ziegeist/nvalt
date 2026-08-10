@@ -22,6 +22,7 @@
 
 
 #import "GlobalPrefs.h"
+#include "BufferUtils.h"
 #import "NSData_transformations.h"
 #import "NotationPrefs.h"
 #import "BookmarksController.h"

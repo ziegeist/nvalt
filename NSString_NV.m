@@ -16,6 +16,7 @@
      or promote products derived from this software without specific prior written permission. */
 
 #import "NSString_NV.h"
+#include "BufferUtils.h"
 #import "NSData_transformations.h"
 #import "NSFileManager_NV.h"
 #import "NoteObject.h"

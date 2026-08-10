@@ -26,6 +26,9 @@
 #include <sys/param.h>
 #include <sys/mount.h>
 
+//defined __private_extern__ in FSExchangeObjectsCompat.c
+u_int32_t volumeCapabilities(const char *path);
+
 #import <Foundation/Foundation.h>
 #include <openssl/md5.h>
 
