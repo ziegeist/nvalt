@@ -27,6 +27,9 @@
 #import "NSCollection_utils.h"
 #import "NSString_NV.h"
 
+//private CoreFoundation function, still exported but no longer implicitly declarable
+extern CFHashCode CFHashBytes(uint8_t *bytes, CFIndex length);
+
 //file descriptor based for lower level access
 
 //also used as an ad-hoc lock file;

@@ -10,7 +10,8 @@
 #import "RBSplitView.h"
 #import "RBSplitViewPrivateDefines.h"
 
-//#import "AppController.h"
+//declared in AppController.h; forward-declare to avoid importing it here
+void outletObjectAwoke(id sender);
 
 // Please don't remove this copyright notice!
 static const unsigned char RBSplitView_Copyright[] __attribute__ ((used)) =

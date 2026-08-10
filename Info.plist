@@ -171,11 +171,6 @@
 	<string>public.app-category.productivity</string>
 	<key>LSMinimumSystemVersion</key>
 	<string>${MACOSX_DEPLOYMENT_TARGET}</string>
-	<key>LSMinimumSystemVersionByArchitecture</key>
-	<dict>
-		<key>x86_64</key>
-		<string>${MACOSX_DEPLOYMENT_TARGET}</string>
-	</dict>
 	<key>LSUIElement</key>
 	<false/>
 	<key>NSAppTransportSecurity</key>
@@ -225,12 +220,6 @@
 	<true/>
 	<key>OSAScriptingDefinition</key>
 	<string>Notation.sdef</string>
-	<key>SUCheckAtStartup</key>
-	<false/>
-	<key>SUPublicDSAKeyFile</key>
-	<string>dsa_pub.pem</string>
-	<key>SUScheduledCheckInterval</key>
-	<real>345600</real>
 	<key>SmartCrashReports_CompanyName</key>
 	<string>Notational.net</string>
 	<key>SmartCrashReports_EmailTicket</key>

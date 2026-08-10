@@ -11,7 +11,8 @@
 
 
 #import "EmptyView.h"
-//#import "AppController.h"
+//declared in AppController.h; forward-declare to avoid importing it here
+void outletObjectAwoke(id sender);
 
 @implementation EmptyView
 
